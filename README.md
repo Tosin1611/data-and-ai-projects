@@ -14,4 +14,4 @@ Nine projects by Oluwatosin Ajayi, covering machine learning, forecasting, SQL, 
 | [8. Secure healthcare app](8-secure-healthcare-app) | Flask app with role-based access for patients, clinicians and admins | [README](8-secure-healthcare-app/README.md) |
 | [9. Demand forecasting](9-demand-forecasting) | Forecasts GB half-hourly electricity demand with several models | [Notebook](9-demand-forecasting/Demand_Forecasting_Corrected.ipynb) |
 
-Project 1 was a team project. Only the notes-to-actions skill is included here; the other two skills described in its README belong to teammates.
+Projects 1 and 9 were team projects, and project 6 was a pair project with Kenzy. In project 1, only the notes-to-actions skill is included. In project 9, I prepared the data, selected the model inputs and evaluated the results.
