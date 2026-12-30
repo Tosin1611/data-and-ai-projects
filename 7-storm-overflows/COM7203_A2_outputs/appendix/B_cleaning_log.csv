@@ -1,0 +1,10 @@
+rule,rows_affected,action
+1 Company names shortened,84956,relabelled
+2 Emergency overflows,495,removed
+3 Non-numeric spill counts,1056,set to missing
+4 EDM % on 0-1 scale,27627,multiplied by 100
+5 Exact duplicates (whole row identical + real identifier),5,removed
+5b Identical rows without a real identifier,10,"reviewed, kept"
+6a Counts above 365,8,"flagged, kept"
+6b Counts above 732 or negative,0,set to missing
+6c Non-whole spill counts,1,set to missing

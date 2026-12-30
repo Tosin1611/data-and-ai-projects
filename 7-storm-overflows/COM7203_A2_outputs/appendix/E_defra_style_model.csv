@@ -1,0 +1,2 @@
+n,rain_coef_per_mm,ci_low,ci_high,p_value,trend_per_year,trend_p,boot_low,boot_high,boot_fits,fixed_trend_coef,fixed_year_coef,pct_more_spills_for_10pct_more_rain
+60,0.00338,0.00254,0.00423,0.0,-0.09096,0.00167,0.00261,0.00403,2000,0.00388,0.00372,12.04562

@@ -1,0 +1,4 @@
+.env
+auth.db
+app.log
+__pycache__/

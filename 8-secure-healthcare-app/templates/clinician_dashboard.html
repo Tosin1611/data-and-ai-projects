@@ -1,0 +1,82 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h1>Clinician Dashboard</h1>
+
+<form method="POST">
+    <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+    <label>Patient ID</label>
+    <input type="text" name="patient_id">
+
+    <label>Full Name</label>
+    <input type="text" name="full_name">
+
+    <button type="submit">Search</button>
+</form>
+
+{% if results %}
+    <table>
+        <tr>
+            <th>Patient ID</th>
+            <th>Full Name</th>
+            <th>Age</th>
+            <th>Action</th>
+        </tr>
+        {% for record in results %}
+        <tr>
+            <td>{{ record.patient_id }}</td>
+            <td>{{ record.full_name }}</td>
+            <td>{{ record.age }}</td>
+            <td><a href="{{ url_for('clinician.view_patient', patient_id=record.patient_id) }}">View</a></td>
+        </tr>
+        {% endfor %}
+    </table>
+{% elif request.method == "POST" %}
+    <p>No matching patients.</p>
+{% endif %}
+
+<div class="card">
+    <h3 class="section-title">Create Patient Record</h3>
+    <form method="POST" action="{{ url_for('clinician.create_patient') }}">
+        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+        <label>Patient ID</label>
+        <input type="text" name="patient_id" required>
+
+        <label>Full Name</label>
+        <input type="text" name="full_name" required>
+
+        <label>Age</label>
+        <input type="text" name="age" required>
+
+        <label>Sex</label>
+        <select name="sex" required>
+            <option value="Female">Female</option>
+            <option value="Male">Male</option>
+        </select>
+
+        <label>Blood Pressure</label>
+        <input type="text" name="blood_pressure" required>
+
+        <label>Cholesterol</label>
+        <input type="text" name="cholesterol" required>
+
+        {% for name, label in [("fasting_blood_sugar", "Fasting Blood Sugar above 120 mg/dl"),
+                               ("exercise_angina", "Exercise-Induced Angina")] %}
+        <label>{{ label }}</label>
+        <select name="{{ name }}" required>
+            <option>Not recorded</option>
+            <option>Yes</option>
+            <option>No</option>
+        </select>
+        {% endfor %}
+
+        <label>Resting ECG</label>
+        <input type="text" name="resting_ecg" required>
+
+        <label>Medical History</label>
+        <textarea name="medical_history" required></textarea>
+
+        <button type="submit">Create Patient Record</button>
+    </form>
+</div>
+{% endblock %}

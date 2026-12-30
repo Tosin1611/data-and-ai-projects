@@ -1,0 +1,11 @@
+model,n,beta,se,ci_low,ci_high,r_squared,adjusted_2025,adj_change_2022_2025_%,adj_change_2024_2025_%,adj_change_2020_2025_%,rain_share_2024_2025,rain_share_2020_2025
+"M1 Main: company + year effects, regional rain, weighted",60.0,1.735,0.362,0.915,2.555,0.903,23.829,-14.515,1.755,-10.643,1.04,0.768
+"M2 Company effects + linear trend, regional rain",60.0,1.442,0.115,1.181,1.703,0.883,23.235,-13.913,-5.755,-16.096,0.864,0.639
+"M3 Company effects only, regional rain",60.0,1.499,0.109,1.253,1.746,0.843,23.35,-14.031,-4.335,-15.059,0.899,0.664
+"M4 Company effects + trend, England rain",60.0,1.364,0.163,0.994,1.734,0.846,23.079,-13.752,-7.662,-17.493,0.818,0.604
+"M5 Main model, unweighted",60.0,1.543,0.394,0.651,2.434,0.883,23.437,-14.12,-3.247,-14.266,0.924,0.683
+"M6 Main model, alternative region mapping",60.0,1.586,0.493,0.472,2.701,0.89,23.525,-14.21,-2.137,-13.46,0.951,0.702
+"M7 National, England only (n = 6; rejected in A1)",6.0,1.364,0.334,0.438,2.29,0.807,23.079,-13.752,-7.664,-17.494,0.818,0.604
+"Simple ratio (beta = 1, no model)",,1.0,,,,,22.365,-12.995,-16.063,-23.71,0.599,0.443
+M1 at bootstrap lower bound,,0.938,,,,,22.245,-12.866,-17.413,-24.719,0.562,0.415
+M1 at bootstrap upper bound,,2.343,,,,,25.114,-15.753,19.323,1.844,1.404,1.038

@@ -1,0 +1,11 @@
+company,overflows_listed,overflows,spills,ea_with_data,ea_listed,ea_spills,diff_listed,diff_with_data,diff_spills
+Anglian,735,711,17428.0,711,735,17428,0,0,0.0
+Dwr Cymru Welsh Water,120,116,3969.0,116,120,3969,0,0,0.0
+Northumbrian,1520,1452,32497.0,1485,1520,32497,0,-33,0.0
+Severn Trent,2288,2288,60982.0,2276,2288,60982,0,12,0.0
+South West,1095,1095,42053.0,1095,1095,42053,0,0,0.0
+Southern,982,764,19782.0,945,982,19782,0,-181,0.0
+Thames,468,463,18443.0,463,468,18443,0,0,0.0
+United Utilities,1925,1924,113940.0,1925,1925,113940,0,-1,0.0
+Wessex,975,971,29014.0,971,975,28994,0,0,20.0
+Yorkshire,2185,2157,65083.0,2105,2185,65083,0,52,0.0

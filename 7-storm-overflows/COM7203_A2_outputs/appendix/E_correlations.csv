@@ -1,0 +1,5 @@
+test,n,points_left,pearson_r,ci_low,ci_high,p_value,spearman_rho,spearman_p
+1 Spills per overflow vs rainfall,6,6,0.9,0.329,0.989,0.014,0.771,0.072
+2 Total spills vs rainfall,6,6,0.984,0.854,0.998,0.0,0.943,0.005
+3 Year-on-year changes (first differences),5,5,0.978,0.7,0.999,0.004,0.9,0.037
+"4 Within company (log, company-demeaned)",60,50,0.828,0.715,0.899,0.0,0.8,0.0

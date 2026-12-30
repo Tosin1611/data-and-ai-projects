@@ -1,0 +1,11 @@
+,Lasso (strict),Ridge (fair),RFE place,Decision
+ND_YESTERDAY,3352.0,3425.0,1,Keep - all models
+ND_LAST_WEEK,2224.0,2361.0,2,Keep - all models
+DAY_OF_WEEK,-474.0,-715.0,3,Keep - all models
+HOLIDAY,-13.0,-344.0,4,Keep - holiday test
+HOLIDAY_LAST_WEEK,28.0,349.0,5,Keep - holiday test
+CHRISTMAS_WEEK,-0.0,-200.0,6,Keep - holiday test
+SETTLEMENT_PERIOD,0.0,143.0,7,Keep - tree/neural models
+HOLIDAY_YESTERDAY,0.0,96.0,8,Keep - holiday test
+MONTH,-0.0,68.0,9,Keep - tree/neural models
+WEEKEND,-0.0,-20.0,10,Drop - twin of DAY_OF_WEEK

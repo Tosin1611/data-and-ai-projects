@@ -1,0 +1,465 @@
+{
+  "required_test": [
+    {
+      "question": "What are the four functions of the AI RMF Core?",
+      "answerable": true,
+      "answer": "The four functions of the AI RMF Core are Govern, Map, Measure, and Manage.",
+      "mark": "right",
+      "pages": [
+        20,
+        42,
+        20
+      ],
+      "similarity": [
+        0.78,
+        0.69,
+        0.66
+      ],
+      "top_passage": "5. AI RMF Core: The AI RMF Core provides outcomes and actions that enable dialogue, understanding, and activities to manage AI risks and responsibly develop trustworthy AI systems. As illustrated in Figure 5, the Core is composed of four functions: GOVERN, MAP, MEASURE, and MANAGE. Each of these high-level functions is broken down into categories and subcategories. Categories and subcategories are subdivided into specific actions and outcomes. Actions do not constitute a checklist, nor are they necessarily an ordered set of steps. Fig. 5. Functions organize AI risk management activities at their highest level to govern, map, measure, and manage AI risks."
+    },
+    {
+      "question": "According to the framework, what does it mean for an AI system to be \"safe\"?",
+      "answerable": true,
+      "answer": "According to the framework, for an AI system to be considered safe, it must not under defined conditions lead to a state in which human life, health, property, or the environment is endangered.",
+      "mark": "right",
+      "pages": [
+        14,
+        15,
+        30
+      ],
+      "similarity": [
+        0.74,
+        0.71,
+        0.69
+      ],
+      "top_passage": "3.2 Safe: AI systems should “not under defined conditions, lead to a state in which human life, health, property, or the environment is endangered” (Source: ISO/IEC TS 5723:2022). Safe operation of AI systems is improved through: • responsible design, development, and deployment practices; • clear information to deployers on responsible use of the system; • responsible decision-making by deployers and end users; and • explanations and documentation of risks based on empirical evidence of incidents. Different types of safety risks may require tailored AI risk management approaches based on context and the severity of potential risks presented."
+    },
+    {
+      "question": "What are the three major categories of AI bias NIST identifies?",
+      "answerable": true,
+      "answer": "The three major categories of AI bias identified by NIST are systemic, computational and statistical, and human-cognitive.",
+      "mark": "right",
+      "pages": [
+        17,
+        18,
+        18
+      ],
+      "similarity": [
+        0.71,
+        0.67,
+        0.65
+      ],
+      "top_passage": "Systems in which harmful biases are mitigated are not necessarily fair. For example, systems in which predictions are somewhat balanced across demographic groups may still be inaccessible to individuals with disabilities or affected by the digital divide or may exacerbate existing disparities or systemic biases. Bias is broader than demographic balance and data representativeness. NIST has identified three major categories of AI bias to be considered and managed: systemic, computational and statistical, and human-cognitive. Each of these can occur in the absence of prejudice, partiality, or discriminatory intent."
+    },
+    {
+      "question": "Is the AI RMF mandatory or voluntary?",
+      "answerable": true,
+      "answer": "The AI RMF is voluntary.",
+      "mark": "right",
+      "pages": [
+        2,
+        42,
+        1
+      ],
+      "similarity": [
+        0.68,
+        0.66,
+        0.6
+      ],
+      "top_passage": "(ISO/IEC TR 24368:2022). As directed by the National Artificial Intelligence Initiative Act of 2020 (P.L. 116-283), the goal of the AI RMF is to offer a resource to the organizations designing, developing, deploying, or using AI systems to help manage the many risks of AI and promote trustworthy and responsible development and use of AI systems. The Framework is intended to be voluntary, rights-preserving, non-sector-specific, and use-case agnostic, providing flexibility to organizations of all sizes and in all sectors and throughout society to implement the approaches in the Framework."
+    },
+    {
+      "question": "What is the difference between explainability and interpretability, per this document?",
+      "answerable": true,
+      "answer": "Explainability refers to a representation of the mechanisms underlying AI systems' operation, while interpretability refers to the meaning of AI systems' output in the context of their designed functional purposes.",
+      "mark": "right",
+      "pages": [
+        16,
+        17,
+        16
+      ],
+      "similarity": [
+        0.75,
+        0.69,
+        0.64
+      ],
+      "top_passage": "3.5 Explainable and Interpretable: Explainability refers to a representation of the mechanisms underlying AI systems’ operation, whereas interpretability refers to the meaning of AI systems’ output in the context of their designed functional purposes. Together, explainability and interpretability assist those operating or overseeing an AI system, as well as users of an AI system, to gain deeper insights into the functionality and trustworthiness of the system, including its outputs. The underlying assumption is that perceptions of negative risk stem from a lack of ability to make sense of, or contextualize, system output appropriately."
+    },
+    {
+      "question": "What does the GOVERN function of the AI RMF do?",
+      "answerable": true,
+      "answer": "The GOVERN function of the AI RMF involves managing the risks associated with AI systems and promoting their trustworthy and responsible development and use.",
+      "mark": "WRONG or incomplete",
+      "pages": [
+        21,
+        2,
+        1
+      ],
+      "similarity": [
+        0.71,
+        0.71,
+        0.7
+      ],
+      "top_passage": "After instituting the outcomes in GOVERN, most users of the AI RMF would start with the MAP function and continue to MEASURE or MANAGE. However users integrate the functions, the process should be iterative, with cross-referencing between functions as necessary. Similarly, there are categories and subcategories with elements that apply to multiple functions, or that logically should take place before certain subcategory decisions."
+    },
+    {
+      "question": "What is \"residual risk\" as defined in this framework?",
+      "answerable": true,
+      "answer": "Residual risk, as defined in this framework, refers to risk that remains even after risk treatment has been applied.",
+      "mark": "right",
+      "pages": [
+        8,
+        7,
+        42
+      ],
+      "similarity": [
+        0.64,
+        0.48,
+        0.48
+      ],
+      "top_passage": "Nonetheless, regularly assessing and prioritizing risk based on context remains important because non-human-facing AI systems can have downstream safety or social implications. Residual risk – defined as risk remaining after risk treatment (Source: ISO GUIDE 73) – directly impacts end users or affected individuals and communities. Documenting residual risks will call for the system provider to fully consider the risks of deploying the AI product and will inform end users about potential negative impacts of interacting with the system."
+    },
+    {
+      "question": "What specific financial penalty does an organization face for non-compliance with the AI RMF?",
+      "answerable": false,
+      "answer": "This is not in the document.",
+      "mark": "right (refused)",
+      "pages": [
+        7,
+        9,
+        7
+      ],
+      "similarity": [
+        0.61,
+        0.59,
+        0.58
+      ],
+      "top_passage": "Where established guidelines do not exist, organizations should define reasonable risk tolerance. Once tolerance is defined, this AI RMF can be used to manage risks and to document risk management processes."
+    },
+    {
+      "question": "Which named companies has NIST certified as compliant with the AI RMF?",
+      "answerable": false,
+      "answer": "This is not in the document.",
+      "mark": "right (refused)",
+      "pages": [
+        2,
+        42,
+        19
+      ],
+      "similarity": [
+        0.65,
+        0.6,
+        0.57
+      ],
+      "top_passage": "The AI RMF is intended to be practical, to adapt to the AI landscape as AI technologies continue to develop, and to be operationalized by organizations in varying degrees and capacities so society can benefit from AI while also being protected from its potential harms. The Framework and supporting resources will be updated, expanded, and improved based on evolving technology, the standards landscape around the world, and AI community experience and feedback. NIST will continue to align the AI RMF and related guidance with applicable international standards, guidelines, and practices."
+    },
+    {
+      "question": "What is the exact budget NIST allocated to developing the AI RMF Playbook?",
+      "answerable": false,
+      "answer": "This is not in the document.",
+      "mark": "right (refused)",
+      "pages": [
+        "inside cover",
+        21,
+        3
+      ],
+      "similarity": [
+        0.65,
+        0.64,
+        0.62
+      ],
+      "top_passage": "The first number will represent the generation of the AI RMF and its companion documents (e.g., 1.0) and will change only with major revisions. Minor revisions will be tracked using “.n” after the generation number (e.g., 1.1). All changes will be tracked using a Version Control Table which identifies the history, including version number, date of change, and description of change. NIST plans to update the AI RMF Playbook frequently. Comments on the AI RMF Playbook may be sent via email to AIframework@nist.gov at any time and will be reviewed and integrated on a semi-annual basis."
+    }
+  ],
+  "practice": [
+    {
+      "question": "What does the MAP function do?",
+      "answerable": true,
+      "answer": "The MAP function suggests opportunities to define and document processes for operator and practitioner proficiency with AI system performance and trustworthiness concepts, and to define relevant technical standards and certifications.",
+      "mark": "WRONG or incomplete",
+      "pages": [
+        24,
+        41,
+        41
+      ],
+      "similarity": [
+        0.64,
+        0.61,
+        0.56
+      ],
+      "top_passage": "5.2 Map: The MAP function establishes the context to frame risks related to an AI system. The AI lifecycle consists of many interdependent activities involving a diverse set of actors (See Figure 3). In practice, AI actors in charge of one part of the process often do not have full visibility or control over other parts and their associated contexts. The interdependencies between these activities, and among the relevant AI actors, can make it difficult to reliably anticipate impacts of AI systems."
+    },
+    {
+      "question": "How does the framework define risk?",
+      "answerable": true,
+      "answer": "The framework defines risk as the composite measure of an event's probability of occurring and the magnitude or degree of its consequences.",
+      "mark": "right",
+      "pages": [
+        7,
+        4,
+        39
+      ],
+      "similarity": [
+        0.68,
+        0.64,
+        0.63
+      ],
+      "top_passage": "The Framework is intended to be flexible and to augment existing risk practices which should align with applicable laws, regulations, and norms. Organizations should follow existing regulations and guidelines for risk criteria, tolerance, and response established by organizational, domain, discipline, sector, or professional requirements. Some sectors or industries may have established definitions of harm or established documentation, reporting, and disclosure requirements. Within sectors, risk management may depend on existing guidelines for specific applications and use case settings. Where established guidelines do not exist, organizations should define reasonable risk tolerance."
+    },
+    {
+      "question": "What does robustness mean in this document?",
+      "answerable": true,
+      "answer": "Robustness means the \"ability of a system to maintain its level of performance under a variety of circumstances\" according to the ISO/IEC TS 5723:2022 standard.",
+      "mark": "right",
+      "pages": [
+        14,
+        14,
+        15
+      ],
+      "similarity": [
+        0.68,
+        0.65,
+        0.49
+      ],
+      "top_passage": "Robustness is a goal for appropriate system functionality in a broad set of conditions and circumstances, including uses of AI systems not initially anticipated. Robustness requires not only that the system perform exactly as it does under expected uses, but also that it should perform in ways that minimize potential harms to people if it is operating in an unexpected setting. Validity and reliability for deployed AI systems are often assessed by ongoing testing or monitoring that confirms a system is performing as intended."
+    },
+    {
+      "question": "What are privacy-enhancing technologies?",
+      "answerable": true,
+      "answer": "Privacy-enhancing technologies (\"PETs\") for AI, as well as data minimizing methods such as de-identification and aggregation for certain model outputs, can support design for privacy-enhanced AI systems.",
+      "mark": "right",
+      "pages": [
+        17,
+        17,
+        17
+      ],
+      "similarity": [
+        0.59,
+        0.59,
+        0.53
+      ],
+      "top_passage": "3.6 Privacy-Enhanced: Privacy refers generally to the norms and practices that help to safeguard human autonomy, identity, and dignity. These norms and practices typically address freedom from intrusion, limiting observation, or individuals’ agency to consent to disclosure or control of facets of their identities (e.g., body, data, reputation). (See The NIST Privacy Framework: A Tool for Improving Privacy through Enterprise Risk Management.) Privacy values such as anonymity, confidentiality, and control generally should guide choices for AI system design, development, and deployment."
+    },
+    {
+      "question": "What do AI RMF profiles describe?",
+      "answerable": true,
+      "answer": "AI RMF profiles describe implementations of AI RMF functions, categories, and subcategories tailored to specific settings or applications, illustrating and offering insights into managing AI risk across different stages of the AI lifecycle or in particular sectors, technologies, or end-use contexts.",
+      "mark": "right",
+      "pages": [
+        33,
+        33,
+        1
+      ],
+      "similarity": [
+        0.82,
+        0.76,
+        0.71
+      ],
+      "top_passage": "6. AI RMF Profiles: AI RMF use-case profiles are implementations of the AI RMF functions, categories, and subcategories for a specific setting or application based on the requirements, risk tolerance, and resources of the Framework user: for example, an AI RMF hiring profile or an AI RMF fair housing profile. Profiles may illustrate and offer insights into how risk can be managed at various stages of the AI lifecycle or in specific sector, technology, or end-use applications."
+    },
+    {
+      "question": "How often will the AI RMF be formally reviewed?",
+      "answerable": true,
+      "answer": "This is not in the document.",
+      "mark": "WRONG (refused)",
+      "pages": [
+        19,
+        42,
+        42
+      ],
+      "similarity": [
+        0.63,
+        0.59,
+        0.58
+      ],
+      "top_passage": "4. Effectiveness of the AI RMF: Evaluations of AI RMF effectiveness – including ways to measure bottom-line improvements in the trustworthiness of AI systems – will be part of future NIST activities, in conjunction with the AI community. Organizations and other users of the Framework are encouraged to periodically evaluate whether the AI RMF has improved their ability to manage AI risks, including but not limited to their policies, processes, practices, implementation plans, indicators, measurements, and expected outcomes."
+    },
+    {
+      "question": "What is risk tolerance?",
+      "answerable": true,
+      "answer": "Risk tolerance refers to an organization's or AI actor's readiness to bear a certain level of risk in order to achieve its objectives, which can be influenced by various factors such as legal or regulatory requirements, policies, norms, and evolving technologies.",
+      "mark": "right",
+      "pages": [
+        7,
+        7,
+        7
+      ],
+      "similarity": [
+        0.75,
+        0.71,
+        0.67
+      ],
+      "top_passage": "1.2.2 Risk Tolerance: While the AI RMF can be used to prioritize risk, it does not prescribe risk tolerance. Risk tolerance refers to the organization’s or AI actor’s (see Appendix A) readiness to bear the risk in order to achieve its objectives. Risk tolerance can be influenced by legal or regulatory requirements (Adapted from: ISO GUIDE 73). Risk tolerance and the level of risk that is acceptable to organizations or society are highly contextual and application and use-case specific. Risk tolerances can be influenced by policies and norms established by AI system owners, organizations, industries, communities, or policy makers."
+    },
+    {
+      "question": "Who is the framework intended for?",
+      "answerable": true,
+      "answer": "The framework is intended for organizations of all sizes and in all sectors and throughout society to implement the approaches in the Framework.",
+      "mark": "right",
+      "pages": [
+        2,
+        39,
+        3
+      ],
+      "similarity": [
+        0.58,
+        0.5,
+        0.48
+      ],
+      "top_passage": "The Framework is intended to be voluntary, rights-preserving, non-sector-specific, and use-case agnostic, providing flexibility to organizations of all sizes and in all sectors and throughout society to implement the approaches in the Framework. The Framework is designed to equip organizations and individuals – referred to here as AI actors – with approaches that increase the trustworthiness of AI systems, and to help foster the responsible design, development, deployment, and use of AI systems over time."
+    },
+    {
+      "question": "Is the AI RMF Playbook required or optional?",
+      "answerable": true,
+      "answer": "The AI RMF Playbook is voluntary and organizations can utilize the suggestions according to their needs and interests.",
+      "mark": "right",
+      "pages": [
+        21,
+        20,
+        "inside cover"
+      ],
+      "similarity": [
+        0.72,
+        0.59,
+        0.55
+      ],
+      "top_passage": "Like the AI RMF, the Playbook is voluntary and organizations can utilize the suggestions according to their needs and interests. Playbook users can create tailored guidance selected from suggested material for their own use and contribute their suggestions for sharing with the broader community. Along with the AI RMF, the Playbook is part of the NIST Trustworthy and Responsible AI Resource Center. Framework users may apply these functions as best suits their needs for managing AI risks based on their resources and capabilities."
+    },
+    {
+      "question": "What are the seven characteristics of trustworthy AI?",
+      "answerable": true,
+      "answer": "The seven characteristics of trustworthy AI, according to the passage, are:\n\n1. Valid and reliable\n2. Safe\n3. Secure and resilient\n4. Accountable and transparent\n5. Explainable and interpretable\n6. Privacy-enhanced\n7. Fair with harmful bias managed",
+      "mark": "right",
+      "pages": [
+        12,
+        12,
+        12
+      ],
+      "similarity": [
+        0.77,
+        0.76,
+        0.74
+      ],
+      "top_passage": "3. AI Risks and Trustworthiness: For AI systems to be trustworthy, they often need to be responsive to a multiplicity of criteria that are of value to interested parties. Approaches which enhance AI trustworthiness can reduce negative AI risks. This Framework articulates the following characteristics of trustworthy AI and offers guidance for addressing them. Characteristics of trustworthy AI systems include: valid and reliable, safe, secure and resilient, accountable and transparent, explainable and interpretable, privacy-enhanced, and fair with harmful bias managed. Creating trustworthy AI requires balancing each of these characteristics based on the AI system’s context of use."
+    },
+    {
+      "question": "How many people work at NIST?",
+      "answerable": false,
+      "answer": "This is not in the document.",
+      "mark": "right (refused)",
+      "pages": [
+        19,
+        19,
+        2
+      ],
+      "similarity": [
+        0.28,
+        0.27,
+        0.26
+      ],
+      "top_passage": "Organizations and other users of the Framework are encouraged to periodically evaluate whether the AI RMF has improved their ability to manage AI risks, including but not limited to their policies, processes, practices, implementation plans, indicators, measurements, and expected outcomes. NIST intends to work collaboratively with others to develop metrics, methodologies, and goals for evaluating the AI RMF’s effectiveness, and to broadly share results and supporting information."
+    },
+    {
+      "question": "Which programming language should AI systems be written in?",
+      "answerable": false,
+      "answer": "This is not in the document.",
+      "mark": "right (refused)",
+      "pages": [
+        1,
+        38,
+        39
+      ],
+      "similarity": [
+        0.5,
+        0.49,
+        0.47
+      ],
+      "top_passage": "The AI RMF refers to an AI system as an engineered or machine-based system that can, for a given set of objectives, generate outputs such as predictions, recommendations, or decisions influencing real or virtual environments. AI systems are designed to operate with varying levels of autonomy (Adapted from: OECD Recommendation on AI:2019; ISO/IEC 22989:2022). While there are myriad standards and best practices to help organizations mitigate the risks of traditional software or information-based systems, the risks posed by AI systems are in many ways unique (See Appendix B)."
+    },
+    {
+      "question": "What is the phone number of the AI RMF team?",
+      "answerable": false,
+      "answer": "This is not in the document.",
+      "mark": "right (refused)",
+      "pages": [
+        42,
+        2,
+        "inside cover"
+      ],
+      "similarity": [
+        0.53,
+        0.51,
+        0.5
+      ],
+      "top_passage": "Appendix D: Attributes of the AI RMF NIST described several key attributes of the AI RMF when work on the Framework first began. These attributes have remained intact and were used to guide the AI RMF’s development. They are provided here as a reference. The AI RMF strives to: 1. Be risk-based, resource-efficient, pro-innovation, and voluntary. 2. Be consensus-driven and developed and regularly updated through an open, transparent process. All stakeholders should have the opportunity to contribute to the AI RMF’s development. 3."
+    },
+    {
+      "question": "Who won the contract to build the AI RMF website?",
+      "answerable": false,
+      "answer": "This is not in the document.",
+      "mark": "right (refused)",
+      "pages": [
+        42,
+        2,
+        3
+      ],
+      "similarity": [
+        0.61,
+        0.56,
+        0.52
+      ],
+      "top_passage": "Appendix D: Attributes of the AI RMF NIST described several key attributes of the AI RMF when work on the Framework first began. These attributes have remained intact and were used to guide the AI RMF’s development. They are provided here as a reference. The AI RMF strives to: 1. Be risk-based, resource-efficient, pro-innovation, and voluntary. 2. Be consensus-driven and developed and regularly updated through an open, transparent process. All stakeholders should have the opportunity to contribute to the AI RMF’s development. 3."
+    },
+    {
+      "question": "What fine did the regulator give to a hospital?",
+      "answerable": false,
+      "answer": "This is not in the document.",
+      "mark": "right (refused)",
+      "pages": [
+        7,
+        24,
+        31
+      ],
+      "similarity": [
+        0.23,
+        0.23,
+        0.23
+      ],
+      "top_passage": "The Framework is intended to be flexible and to augment existing risk practices which should align with applicable laws, regulations, and norms. Organizations should follow existing regulations and guidelines for risk criteria, tolerance, and response established by organizational, domain, discipline, sector, or professional requirements. Some sectors or industries may have established definitions of harm or established documentation, reporting, and disclosure requirements. Within sectors, risk management may depend on existing guidelines for specific applications and use case settings. Where established guidelines do not exist, organizations should define reasonable risk tolerance."
+    },
+    {
+      "question": "How much does the AI RMF training course cost?",
+      "answerable": false,
+      "answer": "This is not in the document.",
+      "mark": "right (refused)",
+      "pages": [
+        3,
+        42,
+        2
+      ],
+      "similarity": [
+        0.46,
+        0.46,
+        0.45
+      ],
+      "top_passage": "Additional resources related to the Framework are included in the AI RMF Playbook, which is available via the NIST AI RMF website: https://www.nist.gov/itl/ai-risk-management-framework. Development of the AI RMF by NIST in collaboration with the private and public sectors is directed and consistent with its broader AI efforts called for by the National AI Initiative Act of 2020, the National Security Commission on Artificial Intelligence recommendations, and the Plan for Federal Engagement in Developing Technical Standards and Related Tools."
+    },
+    {
+      "question": "Which country has the strictest AI law?",
+      "answerable": false,
+      "answer": "This is not in the document.",
+      "mark": "right (refused)",
+      "pages": [
+        24,
+        16,
+        7
+      ],
+      "similarity": [
+        0.48,
+        0.46,
+        0.45
+      ],
+      "top_passage": "GOVERN 6: Policies and procedures are in place to address AI risks and benefits arising from third-party software and data and other supply chain issues. GOVERN 6.1: Policies and procedures are in place that address AI risks associated with third-party entities, including risks of infringement of a third-party’s intellectual property or other rights. GOVERN 6.2: Contingency processes are in place to handle failures or incidents in third-party data or AI systems deemed to be high-risk. Categories Subcategories"
+    }
+  ]
+}
